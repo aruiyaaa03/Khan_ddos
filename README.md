@@ -4,30 +4,6 @@
 
 </div>
 
-<div align="center">
-
-   ╔══════════════════════════════════════════════════════════════════╗
-   ║                                                                  ║
-   ║     ██╗  ██╗██╗  ██╗ █████╗ ███╗   ██╗                           ║
-   ║     ██║ ██╔╝██║  ██║██╔══██╗████╗  ██║                           ║
-   ║     █████╔╝ ███████║███████║██╔██╗ ██║                           ║
-   ║     ██╔═██╗ ██╔══██║██╔══██║██║╚██╗██║                           ║
-   ║     ██║  ██╗██║  ██║██║  ██║██║ ╚████║                           ║
-   ║     ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝                           ║
-   ║                                                                  ║
-   ║      ██████╗██╗   ██╗██████╗ ███████╗██████╗                     ║
-   ║     ██╔════╝╚██╗ ██╔╝██╔══██╗██╔════╝██╔══██╗                    ║
-   ║     ██║      ╚████╔╝ ██████╔╝█████╗  ██████╔╝                    ║
-   ║     ██║       ╚██╔╝  ██╔══██╗██╔══╝  ██╔══██╗                    ║
-   ║     ╚██████╗   ██║   ██████╔╝███████╗██║  ██║                    ║
-   ║      ╚═════╝   ╚═╝   ╚═════╝ ╚══════╝╚═╝  ╚═╝                    ║
-   ║                                                                  ║
-   ║          DDoS ATTACK TOOL v2.0  //  ARYN ZYQOR                    ║
-   ║          KHAN CYBER ORGANISATION                                  ║
-   ╚══════════════════════════════════════════════════════════════════╝
-
-</div>
-
 <p align="center">
   <img src="https://img.shields.io/badge/Organization-Khan%20Cyber%20Organisation-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Author-ARYN%20ZYQOR-cyan?style=for-the-badge" />
@@ -50,7 +26,7 @@
 
 **Author:** ARYN ZYQOR
 **Organisation:** Khan Cyber Organisation
-**Telegram:** https://t.me/cyber_shr_1k
+**Telegram:** https://t.me/base64_decoder
 
 ---
 
@@ -104,10 +80,10 @@ Menu flow:
 
 Enter:
 
-- **Target URL or IP** — `example.com` or `1.2.3.4`
-- **Port** — `80` / `443`
-- **Threads** — default `500`
-- **Duration** — `300` = 5 minutes, `600` = 10 minutes, `0` = infinite
+- **Target URL or IP** — example.com or 1.2.3.4
+- **Port** — 80 / 443
+- **Threads** — default 500
+- **Duration** — 300 = 5 minutes, 600 = 10 minutes, 0 = infinite
 
 ---
 
@@ -139,8 +115,8 @@ Enter:
 ## Notice
 
 - Run only on targets you have permission to test.
-- SYN flood requires root on Android: `su -c`.
-- Scapy install: `pip install scapy`.
+- SYN flood requires root on Android: su -c.
+- Scapy install: pip install scapy.
 - Threads 500+ recommended. Termux RAM 3GB+ is safe.
 - Duration 300–600 seconds for sustained attack.
 
@@ -150,15 +126,5 @@ Enter:
 
 **ARYN ZYQOR**
 **Khan Cyber Organisation**
-Telegram: https://t.me/cyber_shr_1k
+Telegram: https://t.me/base64_decoder
 
----
-
-<div align="center">
-
-   ┌───────────────────────────────────────────────────┐
-   │   KHAN CYBER ORGANISATION — BUILT TO BREAK THINGS │
-   │              ARYN ZYQOR  //  2026                 │
-   └───────────────────────────────────────────────────┘
-
-</div>
